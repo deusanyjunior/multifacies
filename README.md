@@ -42,7 +42,7 @@ limita a tópicos, paradoxos e referências históricas ou conceituais.
 Um único arquivo **HTML autossuficiente** — sem dependências, sem build e sem
 bibliotecas externas:
 
-- `landing-multifacies.html` — marcação, estilos (CSS) e lógica (JavaScript) embutidos.
+- `index.html` — marcação, estilos (CSS) e lógica (JavaScript) embutidos.
 - O icosaedro 3D é desenhado em um `<canvas>` com projeção em perspectiva e
   rotação em JavaScript puro (12 vértices, 30 arestas e 20 faces).
 - Os cartões de cada encontro são gerados dinamicamente a partir de uma estrutura
@@ -58,11 +58,19 @@ bibliotecas externas:
 Abra o arquivo diretamente no navegador:
 
 ```
-landing-multifacies.html
+index.html
 ```
 
 Não é preciso servidor nem instalação. Na figura central, **arraste para girar** o
 icosaedro; ao soltar, a rotação automática é retomada.
+
+## Autoria
+
+Entrevista e autoria do projeto:
+
+- Antonio Deusany de Carvalho Junior
+- Edison dos Reis
+- Gabriel Clem Albuquerque Sasdelli
 
 ## Licença
 

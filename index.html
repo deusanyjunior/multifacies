@@ -239,6 +239,23 @@
   }
   .rodape .eyebrow { margin-top: 18px; margin-bottom: 0; }
 
+  .creditos { margin-top: 26px; }
+  .creditos-titulo {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--verde);
+    margin-bottom: 10px;
+  }
+  .creditos ul { list-style: none; padding: 0; margin: 0; }
+  .creditos li {
+    color: var(--tinta);
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.9;
+  }
+
   .fade { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
   .fade.in { opacity: 1; transform: none; }
 
@@ -297,6 +314,14 @@
     <canvas id="cena-rodape" width="900" height="900"></canvas>
   </div>
   <div class="eyebrow">Entrevistada Multifácies</div>
+  <div class="creditos">
+    <span class="creditos-titulo">Entrevista e autoria</span>
+    <ul>
+      <li>Antonio Deusany de Carvalho Junior</li>
+      <li>Edison dos Reis</li>
+      <li>Gabriel Clem Albuquerque Sasdelli</li>
+    </ul>
+  </div>
 </footer>
 
 <script>
